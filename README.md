@@ -17,7 +17,7 @@ creativity to design interfaces that are both efficient and intuitive.
 
 ### 🛠 Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,tailwindcss,figma,git,github" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,prisma,postgres,php,laravel,mysql,js,tailwind,figma,git,github" />
 </p>
 
 ---
