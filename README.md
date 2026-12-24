@@ -34,3 +34,7 @@ creativity to design interfaces that are both efficient and intuitive.
 <a href="https://www.linkedin.com/in/rafadilaras" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" height="35" />
 </a>
+<a href="mailto:rafadilaras@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" height="35" />
+</a>
+
